@@ -1,4 +1,4 @@
-FROM ubuntu:zesty
+FROM ubuntu:zesty-20171122
 MAINTAINER Samuel Tardieu, sam@rfc1149.net
 
 RUN apt-get update && \
