@@ -1,4 +1,4 @@
-FROM debian:stretch
+FROM debian:trixie
 MAINTAINER Samuel Tardieu <sam@rfc1149.net>
 ENV DEBIAN_FRONTEND noninteractive
 
